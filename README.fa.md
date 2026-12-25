@@ -188,7 +188,7 @@ npm run dist
 
 ## مجوز
 
-&rlm;[MIT](LICENSE) © ۲۰۲۶ آریزو تیم. فونت‌ها و آثار دیگران: [NOTICE](NOTICE.md).
+این پروژه با مجوز [MIT](LICENSE) منتشر شده است. حق نشر ۲۰۲۶، آریزو تیم. فونت‌ها و آثار دیگران: [NOTICE](NOTICE.md).
 
 </div>
 
