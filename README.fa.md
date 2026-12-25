@@ -1,129 +1,120 @@
 <div align="center" dir="rtl">
 
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/hero-fa.webp" width="100%" alt="آریزو ترنسلیت"></a>
+
 <a href="https://arizoteam.ir"><img src="docs/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
 
-# 🏝️ Arizo Translate (آریزو ترنسلیت)
-### دستیار هوشمند ترجمه داینامیک آیلند برای ویندوز ۱۰ و ۱۱
+[![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Translate?style=for-the-badge&labelColor=0b1222&color=38bdf8&label=release)](https://github.com/ArizoOwner/Arizo_Translate/releases/latest)
+![platform: Windows 10 | 11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-38bdf8?style=for-the-badge&labelColor=0b1222)
+![built with: Electron](https://img.shields.io/badge/built%20with-Electron-38bdf8?style=for-the-badge&labelColor=0b1222&logo=electron&logoColor=white)
+[![license: MIT](https://img.shields.io/badge/license-MIT-38bdf8?style=for-the-badge&labelColor=0b1222)](LICENSE)
 
-[![زبان: فارسی](https://img.shields.io/badge/زبان-فارسی-emerald.svg)](#)
-[![Language: English](https://img.shields.io/badge/Language-English-blue.svg)](README.md)
-[![سیستم‌عامل](https://img.shields.io/badge/ویندوز-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/ArizoOwner/arizo-translate/releases)
-[![الکترون](https://img.shields.io/badge/الکترون-44.5.1-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![نود جی‌اس](https://img.shields.io/badge/Node.js-%3E%3D20.0-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![مجوز](https://img.shields.io/badge/لایسنس-MIT-blue.svg)](LICENSE)
-[![نسخه](https://img.shields.io/badge/نسخه-v2.0.0-8b5cf6?logo=github)](https://github.com/ArizoOwner/arizo-translate/releases)
+[English](README.md) · **فارسی**
 
-<p align="center">
-  <b>یک ابزار فوق‌العاده سریع، مینیمال و هوشمند برای ترجمه دوطرفه انگلیسی و فارسی بدون خروج از محیط کار</b><br/>
-  <i>دارای رابط کاربری داینامیک آیلند معلق، کاراکتر کارتونی موچی با ردیابی موس، ترجمه درجا در تمام برنامه‌ها و دو موتور هوش مصنوعی.</i>
-</p>
+**جزیرهٔ ترجمهٔ هوشمند ویندوز که داخل هر برنامه‌ای کار می‌کند.**
 
-<!-- نوار تغییر زبان -->
-<p align="center">
-  <b>🌐 انتخاب زبان مستندات:</b> 
-  <a href="README.fa.md"><b>فارسی (Persian)</b></a> • 
-  <a href="README.md"><b>English (انگلیسی)</b></a>
-</p>
-
-<!-- تصویر بنر هدر -->
-<p align="center">
-  <img src="docs/assets/arizo-island-hero.svg" alt="نمای کلی آریزو ترنسلیت داینامیک آیلند" width="100%" style="border-radius: 16px; max-width: 960px;" />
-</p>
-
-[✨ قابلیت‌های کلیدی](#-قابلیت‌های-کلیدی) • [🤖 کاراکتر تعاملی موچی](#-کاراکتر-کارتونی-تعاملی-mochi) • [🌓 تم روز و شب](#-تم‌های-کنتراست-بالا-شب-و-روز-dark--light) • [📥 دانلود فایل‌ها](#-دانلود-نسخه‌های-آماده-ویندوز) • [⌨️ کلیدهای میانبر](#️-کلیدهای-میانبر-سراسری) • [🛠️ راهنمای توسعه](#️-راهنمای-توسعه-و-کامپایل)
-
----
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/button-fa.webp" height="56" alt="دانلود یا باز کردن آریزو ترنسلیت"></a>
 
 </div>
 
-<br/>
+<div dir="rtl">
 
-<!-- تصویر ۳ حالت تعاملی -->
-<p align="center">
-  <img src="docs/assets/arizo-features-showcase.svg" alt="سه حالت تعامل با آریزو ترنسلیت" width="100%" style="border-radius: 16px; max-width: 960px;" />
-</p>
-
----
-
-## 💡 چرا آریزو ترنسلیت؟ (فلسفه ساخت)
+## معرفی
 
 جابجایی مکرر بین تب‌های مرورگر، گوگل ترنسلیت و برنامه‌های مختلف در ویندوز باعث قطع تمرکز ذهنی، کاهش بازدهی کاری و خستگی کاربر می‌شود.
 
-**Arizo Translate** این دغدغه را به‌صورت ریشه‌ای در ویندوز برطرف کرده است. این برنامه با الهام از ایده **Dynamic Island**، به‌صورت یک جزیره معلق و شیک در بالای صفحه نمایش شناور است، هرگز فوکوس فعال پنجره‌های شما را سلب نمی‌کند و با یک میانبر ساده یا راست‌کلیک، متن را در همان جایی که مشغول کار هستید ترجمه یا جایگزین می‌کند.
+&rlm;**Arizo Translate** این دغدغه را به‌صورت ریشه‌ای در ویندوز برطرف کرده است. این برنامه با الهام از ایده **Dynamic Island**، به‌صورت یک جزیره معلق و شیک در بالای صفحه نمایش شناور است، هرگز فوکوس فعال پنجره‌های شما را سلب نمی‌کند و با یک میانبر ساده یا راست‌کلیک، متن را در همان جایی که مشغول کار هستید ترجمه یا جایگزین می‌کند.
 
----
+## نمای برنامه
 
-## ✨ قابلیت‌های کلیدی
+<img src="docs/assets/arizo-island-hero.svg" width="100%" alt="جزیرهٔ آریزو ترنسلیت">
 
-### 🏝️ ۱. جزیره پویای معلق (Dynamic Island)
+<img src="docs/assets/arizo-features-showcase.svg" width="100%" alt="سه حالت ترجمه">
+
+## امکانات
+
+| امکان | توضیح |
+|:---|:---|
+| **جزیرهٔ پویا** | بالای صفحه شناور است و خودش فوکوس را نمی‌گیرد؛ به کپسول هم جمع می‌شود |
+| **ترجمهٔ درجا** | با `Alt + Shift + D` متن شما داخل همان برنامه به ترجمه تبدیل می‌شود |
+| **دکمهٔ شناور** | متن را انتخاب و راست‌کلیک کنید تا دکمهٔ ترجمه بیاید؛ کلیپ‌بورد دست‌نخورده می‌ماند |
+| **دو موتور** | گوگل آنی برای متن کوتاه، هوش مصنوعی آریزو برای لحن و اصطلاح |
+| **تم و زبان** | تیره، روشن یا هماهنگ با ویندوز؛ رابط کامل فارسی و انگلیسی |
+| **موچی** | همراه کارتونی که با نشانگر موس حرکت می‌کند |
+
+<details>
+<summary><b>جزئیات امکانات</b></summary>
+
+### ۱. جزیره پویای معلق (Dynamic Island)
 - **حذف کامل سایه مستطیل‌شکل در ویندوز:** با بهره‌گیری از تنظیمات اختصاصی DWM ویندوز (`thickFrame: false` و `hasShadow: false`)، هرگونه سایه مستطیلی نامناسب و بریدگی‌های کادر در ویندوز ۱۰ و ۱۱ کاملاً برطرف شده است.
 - **بک‌گراند مات و یکدست (Solid Matte):** بدون ترنسپرنسی آزاردهنده و شفافیت ناخواسته، به‌طوری که برنامه‌های در حال اجرای پشت جزیره اصلاً پیدا نیستند.
 - **انیمیشن‌های نرم و الاستیک:** جابجایی روان بین حالت کپسول فشرده (`Ctrl + M`) و حالت کامل جزیره.
 
-### ⚡ ۲. ترجمه جادویی درجا در هر برنامه (`Alt + Shift + D`)
+### ۲. ترجمه جادویی درجا در هر برنامه (`Alt + Shift + D`)
 - در فیلد چت **تلگرام، دیسکورد، واتساپ، نرم‌افزار Word، فرم‌های مرورگر یا ویرایشگرهای کد** متن خود را بنویسید و کلید **`Alt + Shift + D`** را فشار دهید.
 - دستیار بدون باز کردن هیچ پنجره‌ای، متن را خوانده، به فارسی یا انگلیسی روان ترجمه کرده و فوراً در همان فیلد تایپ جایگزین می‌نماید!
 
-### 🎯 ۳. دکمه شناور با راست‌کلیک (Floating Bubble)
+### ۳. دکمه شناور با راست‌کلیک (Floating Bubble)
 - متنی را در هر کجای ویندوز با موس هایلایت کنید و راست‌کلیک نمایید؛ یک حباب شیک و کوچک کنار نشانگر موس ظاهر می‌شود که با زدن روی آن ترجمه کامل پدیدار می‌گردد.
 - **عدم نمایش بی‌مورد:** این دکمه **تنها زمانی ظاهر می‌شود که واقعاً متنی با موس انتخاب شده باشد**. کلیک راست عادی روی دسکتاپ یا منوها هیچ مزاحمتی ایجاد نخواهد کرد.
 - **حفظ حریم کلیپ‌بورد:** مکانیزم ایزولاسیون سنتیل تضمین می‌کند محتوای حافظه کلیپ‌بورد اصلی شما هرگز آسیب ندیده یا متن‌های موقت روی آن بازنویسی نشود.
 
-### 🤖 ۴. کاراکتر کارتونی تعاملی (Mochi)
-<div align="center">
-  <a href="docs/assets/mascot-interactive.html" target="_blank">
-    <img src="docs/assets/mochi-mascot.svg" alt="کاراکتر موچی" width="220" height="220" style="margin: 12px 0;" />
-  </a>
-  <p><i>موچی نفس می‌کشد، پلک می‌زند و به اطراف نگاه می‌کند! <a href="docs/assets/mascot-interactive.html">👉 مشاهده دموی تعاملی وب با ردیابی زنده موس</a></i></p>
-</div>
+### ۴. کاراکتر کارتونی تعاملی (Mochi)
+
+  <div align="center"><img src="docs/assets/mochi-mascot.svg" width="180" alt="Mochi"></div>
 
 - یک همراه کارتونی دوست‌داشتنی و برداری در گوشه داینامیک آیلند.
 - جهت نگاه چشمان و فیزیک بدن موچی به‌صورت زنده با حرکت موس کاربر در سراسر مانیتور تعامل دارد.
 - با کپی کردن ترجمه یا تمیزکاری متن، موچی لبخند زده و جشن می‌گیرد!
 
----
+</details>
 
-## 🌓 تم‌های کنتراست بالا شب و روز (Dark & Light)
+<details>
+<summary><b>تم و زبان برنامه</b></summary>
 
 امکان انتخاب بین **حالت تیره (Dark)**، **حالت روشن (Light)** و **پیروی خودکار از ویندوز (System Default)** بدون هرگونه تداخل رنگی:
 
-<p align="center">
-  <img src="docs/assets/theme-showcase.svg" alt="تم روز و شب آریزو ترنسلیت" width="100%" style="border-radius: 16px; max-width: 960px;" />
-</p>
+<img src="docs/assets/theme-showcase.svg" width="100%" alt="تم روز و شب">
 
-- **🌙 تم تاریک (پیش‌فرض):** مشکی مات لوکس (`#0c0e17`) با المان‌های بنفش نئونی و فونت‌های سفید بسیار خوانا.
-- **☀️ تم روشن:** سفید و خاکستری مات مینیمال (`#ffffff` / `#f8fafc`) با متن‌های سورمه‌ای سیر (`#0f172a`) و کنتراست استاندارد بدون خستگی چشم.
-- **💻 هماهنگ با سیستم:** تغییر خودکار تم با سوییچ تم شب/روز در تنظیمات ویندوز.
-
----
-
-## 🌍 تغییر زبان کل پروژه در تنظیمات (Language Switcher)
+- **تم تاریک (پیش‌فرض):** مشکی مات لوکس (<code dir="ltr">#0c0e17</code>) با المان‌های بنفش نئونی و فونت‌های سفید بسیار خوانا.
+- **تم روشن:** سفید و خاکستری مات مینیمال (<code dir="ltr">#ffffff</code> / <code dir="ltr">#f8fafc</code>) با متن‌های سورمه‌ای سیر (<code dir="ltr">#0f172a</code>) و کنتراست استاندارد بدون خستگی چشم.
+- **هماهنگ با سیستم:** تغییر خودکار تم با سوییچ تم شب/روز در تنظیمات ویندوز.
 
 امکان تغییر کامل زبان محیط کاربری برنامه:
 - **فارسی:** چیدمان کامل راست‌به‌چپ (RTL) با فونت رسمی و چشم‌نواز وزیرمتن (Vazirmatn).
-- **English:** چیدمان چپ‌به‌راست (LTR) با فونت مدرن Plus Jakarta Sans.
-- تغییر آنی با پیش‌نمایش زنده در بخش **تنظیمات (`Ctrl + ,`)**.
+- &rlm;**English:** چیدمان چپ‌به‌راست (LTR) با فونت مدرن Plus Jakarta Sans.
+- تغییر آنی با پیش‌نمایش زنده در بخش **تنظیمات (<code dir="ltr">Ctrl + ,</code>)**.
 
----
+</details>
 
-## 🧠 موتور دوگانه ترجمه (Dual Engine)
+<details>
+<summary><b>موتورهای ترجمه و ارائه‌دهنده‌ها</b></summary>
 
 | موتور | ویژگی‌ها | کاربرد اصلی |
 | :--- | :--- | :--- |
-| **⚡ گوگل آنی (Google Instant)** | سرعت کمتر از ۱۵۰ میلی‌ثانیه، کاملاً رایگان، بدون نیاز به کلید API یا پروکسی. | وب‌گردی روزمره، چت‌های سریع، متن‌های عمومی. |
-| **✦ هوش مصنوعی آریزو (Aphra AI)** | تحلیل چندمرحله‌ای عامل‌محور، درک کنایه‌ها و اصطلاحات، قابلیت تنظیم لحن (رسمی، محاوره‌ای، ادبی، تخصصی). | مقالات، کنایه‌ها و اصطلاحات، کدهای برنامه‌نویسی، ایمیل‌های کاری. |
+| **گوگل آنی (Google Instant)** | سرعت کمتر از ۱۵۰ میلی‌ثانیه، کاملاً رایگان، بدون نیاز به کلید API یا پروکسی. | وب‌گردی روزمره، چت‌های سریع، متن‌های عمومی. |
+| **هوش مصنوعی آریزو (Aphra AI)** | تحلیل چندمرحله‌ای عامل‌محور، درک کنایه‌ها و اصطلاحات، قابلیت تنظیم لحن (رسمی، محاوره‌ای، ادبی، تخصصی). | مقالات، کنایه‌ها و اصطلاحات، کدهای برنامه‌نویسی، ایمیل‌های کاری. |
 
 ### ارائه‌دهندگان هوش مصنوعی پشتیبانی‌شده
-- **Google Gemini** (`gemini-3.8-flash`, `gemini-3.8-pro`, `gemini-3.5-flash`)
-- **DeepSeek** (`deepseek-chat`)
-- **OpenRouter** (تمام مدل‌های مطرح روز)
-- **Groq** (`llama-3.3-70b-versatile`, `llama-3.1-8b-instant`)
-- **OpenAI** (`gpt-4o-mini`, `gpt-4o`)
-- **Ollama / سرورهای محلی** (کاملاً آفلاین، محرمانه و بدون نیاز به کلید)
+- &rlm;**Google Gemini** (`gemini-3.8-flash`, `gemini-3.8-pro`, `gemini-3.5-flash`)
+- &rlm;**DeepSeek** (`deepseek-chat`)
+- &rlm;**OpenRouter** (تمام مدل‌های مطرح روز)
+- &rlm;**Groq** (`llama-3.3-70b-versatile`, `llama-3.1-8b-instant`)
+- &rlm;**OpenAI** (`gpt-4o-mini`, `gpt-4o`)
+- &rlm;**Ollama / سرورهای محلی** (کاملاً آفلاین، محرمانه و بدون نیاز به کلید)
 
----
+</details>
 
-## ⌨️ کلیدهای میانبر سراسری
+## شروع
+
+فایل‌های خروجی رسمی کامپایل‌شده از بخش [GitHub Releases](https://github.com/ArizoOwner/Arizo_Translate/releases/latest) قابل دریافت است:
+
+| نسخه | فرمت | نام فایل | توضیحات |
+| :--- | :--- | :--- | :--- |
+| **نصب‌کننده ویندوز** | نصبی NSIS | `Arizo.Translate.Setup.2.0.0.exe` | فایل نصب خودکار همراه با شورتکات دسکتاپ و استارت منو |
+| **نسخه پرتابل** | پرتابل Portable | `Arizo.Translate-Portable-2.0.0.exe` | نسخه پرتابل و بدون نیاز به نصب (قابل اجرا از روی فلش) |
+
+## کلیدهای میان‌بر
 
 | کلید میانبر | عملکرد | توضیحات |
 | :--- | :--- | :--- |
@@ -136,54 +127,75 @@
 | **`Ctrl + Enter`** | **جایگزینی در برنامه** | پیست کردن خودکار ترجمه در برنامه فعال قبلی |
 | **`Esc`** | **بستن پنجره** | انصراف یا بستن پنجره به Tray ویندوز |
 
----
-
-## 📥 دانلود نسخه‌های آماده ویندوز
-
-فایل‌های خروجی رسمی کامپایل‌شده از بخش [GitHub Releases](https://github.com/ArizoOwner/arizo-translate/releases) قابل دریافت است:
-
-| نسخه | فرمت | نام فایل | توضیحات |
-| :--- | :--- | :--- | :--- |
-| **نصب‌کننده ویندوز** | نصبی NSIS | `Arizo-Translate-Setup-2.0.0.exe` | فایل نصب خودکار همراه با شورتکات دسکتاپ و استارت منو |
-| **نسخه پرتابل** | پرتابل Portable | `Arizo-Translate-2.0.0-Portable.exe` | نسخه پرتابل و بدون نیاز به نصب (قابل اجرا از روی فلش) |
-
----
-
-## 🛠️ راهنمای توسعه و کامپایل
+## توسعه
 
 ### نیازمندی‌ها
 - نود جی‌اس نسخه ۲۰.۰ به بالا (`Node.js >= 20.0`)
 - سیستم‌عامل ویندوز ۱۰ یا ۱۱ نسخه ۶۴ بیتی
 
 ### ۱. دریافت مخزن
+
+<div dir="ltr">
+
 ```bash
-git clone https://github.com/ArizoOwner/arizo-translate.git
-cd arizo-translate
+git clone https://github.com/ArizoOwner/Arizo_Translate.git
+cd Arizo_Translate
 ```
 
+</div>
+
 ### ۲. نصب بسته‌ها
+
+<div dir="ltr">
+
 ```bash
 npm install
 ```
 
+</div>
+
 ### ۳. اجرای برنامه در حالت توسعه
+
+<div dir="ltr">
+
 ```bash
 npm start
 ```
 
+</div>
+
 ### ۴. اجرای آزمون‌های خودکار
+
+<div dir="ltr">
+
 ```bash
 npm test
 ```
 
+</div>
+
 ### ۵. ساخت فایل اجرایی نصبی و پرتابل
+
+<div dir="ltr">
+
 ```bash
 npm run dist
 ```
-فایل‌های خروجی پس از پایان فرآیند کامپایل در پوشه `dist/` قرار می‌گیرند.
 
----
+</div>
 
-## 📄 مجوز و لایسنس
+فایل‌های خروجی پس از پایان فرآیند کامپایل در پوشه <code dir="ltr">dist/</code> قرار می‌گیرند.
 
-این پروژه تحت [مجوز MIT](LICENSE) منتشر شده است. ساخته شده با ❤️ توسط آریزو تیم.
+## مجوز
+
+&rlm;[MIT](LICENSE)
+
+</div>
+
+<div align="center" dir="rtl">
+
+<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+
+<sub>ساختهٔ آریزو تیم.</sub>
+
+</div>
