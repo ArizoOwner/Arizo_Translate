@@ -2,7 +2,7 @@
   "name": "arizo-translate",
   "version": "2.0.0",
   "description": "دستیار هوشمند ترجمه داینامیک آیلند برای ویندوز | Dynamic Island AI Translation Assistant for Windows",
-  "author": "ArizoOwner",
+  "author": "Arizo Team",
   "license": "MIT",
   "main": "main.js",
   "scripts": {

@@ -160,7 +160,7 @@ The output installers and portable binaries will be generated inside the `dist/`
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 Arizo Team. Fonts and other third-party works: [NOTICE](NOTICE.md).
 
 <div align="center">
 
