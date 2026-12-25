@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/hero-fa.webp" width="100%" alt="آریزو ترنسلیت"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/hero-fa.svg" width="100%" alt="آریزو ترنسلیت"></a>
 
 <a href="https://arizoteam.ir"><img src="docs/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
 
@@ -13,7 +13,7 @@
 
 **جزیرهٔ ترجمهٔ هوشمند ویندوز که داخل هر برنامه‌ای کار می‌کند.**
 
-<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/button-fa.webp" height="56" alt="دانلود یا باز کردن آریزو ترنسلیت"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/button-fa.svg" height="56" alt="دانلود یا باز کردن آریزو ترنسلیت"></a>
 
 </div>
 
@@ -194,7 +194,7 @@ npm run dist
 
 <div align="center" dir="rtl">
 
-<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>ساختهٔ آریزو تیم.</sub>
 

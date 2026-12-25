@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/hero-en.webp" width="100%" alt="Arizo Translate"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/hero-en.svg" width="100%" alt="Arizo Translate"></a>
 
 <a href="https://arizoteam.ir"><img src="docs/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
 
@@ -13,7 +13,7 @@
 
 **An AI translation island for Windows that works inside any app.**
 
-<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/button-en.webp" height="56" alt="Get Arizo Translate"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Translate/releases/latest"><img src="docs/assets/readme/button-en.svg" height="56" alt="Get Arizo Translate"></a>
 
 </div>
 
@@ -164,7 +164,7 @@ The output installers and portable binaries will be generated inside the `dist/`
 
 <div align="center">
 
-<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://arizoteam.ir"><img src="docs/assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>Made by Arizo Team.</sub>
 
