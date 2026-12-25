@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://arizoteam.ir"><img src="docs/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
+
 # 🏝️ Arizo Translate
 ### Dynamic Island AI Translation Assistant for Windows 10 & 11
 
@@ -184,4 +186,4 @@ The output installers and portable binaries will be generated inside the `dist/`
 
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE). Built with ❤️ by ArizoOwner.
+Distributed under the [MIT License](LICENSE). Built with ❤️ by Arizo Team.

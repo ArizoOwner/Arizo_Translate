@@ -1,5 +1,7 @@
 <div align="center" dir="rtl">
 
+<a href="https://arizoteam.ir"><img src="docs/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
+
 # 🏝️ Arizo Translate (آریزو ترنسلیت)
 ### دستیار هوشمند ترجمه داینامیک آیلند برای ویندوز ۱۰ و ۱۱
 
@@ -184,4 +186,4 @@ npm run dist
 
 ## 📄 مجوز و لایسنس
 
-این پروژه تحت [مجوز MIT](LICENSE) منتشر شده است. ساخته شده با ❤️ توسط ArizoOwner.
+این پروژه تحت [مجوز MIT](LICENSE) منتشر شده است. ساخته شده با ❤️ توسط آریزو تیم.
